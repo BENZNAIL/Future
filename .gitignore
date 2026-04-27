@@ -1,0 +1,26 @@
+```
+# CMake build artifacts
+build/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+
+# Qt autogen files
+*_autogen/
+
+# Executables
+DocumentGenerator
+
+# Temporary and log files
+*.log
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```

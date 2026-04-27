@@ -1,0 +1,12 @@
+{
+  "name": "Заявление на отпуск",
+  "category": "HR",
+  "fields": [
+    {"id": "full_name", "label": "ФИО полностью", "type": "text", "required": true},
+    {"id": "position", "label": "Должность", "type": "text", "required": true},
+    {"id": "start_date", "label": "Дата начала отпуска", "type": "date", "required": true},
+    {"id": "days_count", "label": "Количество дней", "type": "number", "required": false, "default": "14"},
+    {"id": "is_paid", "label": "Оплачиваемый", "type": "checkbox", "required": false, "default": "true"}
+  ],
+  "template_text": "Генеральному директору ООО \"Ромашка\"\nИванову И.И.\n\nЗАЯВЛЕНИЕ\n\nЯ, {{full_name}}, работающий в должности {{position}}, прошу предоставить мне ежегодный {{#if is_paid}}оплачиваемый{{else}}без сохранения заработной платы{{/if}} отпуск с {{start_date}} продолжительностью {{days_count}} календарных дней.\n\nДата: _____________\nПодпись: _____________"
+}
