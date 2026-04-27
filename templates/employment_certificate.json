@@ -1,0 +1,14 @@
+{
+  "name": "Справка с места работы",
+  "category": "HR",
+  "fields": [
+    {"id": "employee_name", "label": "ФИО сотрудника", "type": "text", "required": true},
+    {"id": "employee_id", "label": "Табельный номер", "type": "text", "required": false},
+    {"id": "position", "label": "Должность", "type": "text", "required": true},
+    {"id": "department", "label": "Отдел/Подразделение", "type": "text", "required": true},
+    {"id": "hire_date", "label": "Дата приема на работу", "type": "date", "required": true},
+    {"id": "salary", "label": "Заработная плата (руб.)", "type": "number", "required": false, "default": "0"},
+    {"id": "purpose", "label": "Цель получения справки", "type": "text", "required": false, "default": "по месту требования"}
+  ],
+  "template_text": "СПРАВКА\n\nВыдана {{employee_name}}, табельный номер {{employee_id}}, в том, что он(а) действительно работает в ООО \"Ромашка\" с {{hire_date}} по настоящее время.\n\nМесто работы: ООО \"Ромашка\"\nПодразделение: {{department}}\nДолжность: {{position}}\n\nЗаработная плата за последние 3 месяца составляет: {{salary}} рублей.\n\nСправка выдана для предоставления {{purpose}}.\n\nГенеральный директор\nООО \"Ромашка\"             _____________ /Иванов И.И./\n\nГлавный бухгалтер         _____________ /Петрова А.С./\n\nМ.П.\n\nДата выдачи: _____________"
+}
